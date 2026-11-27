@@ -1,0 +1,3 @@
+{"id":"restore","answer":"Restore to a new database and verify expected records.","citations":["recovery.md"],"abstained":false}
+{"id":"image","answer":"Check registry reachability and pull credentials.","citations":["deploy.md"],"abstained":false}
+{"id":"unknown","answer":"Insufficient evidence to answer this question.","citations":[],"abstained":true}

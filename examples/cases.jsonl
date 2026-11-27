@@ -1,0 +1,3 @@
+{"id":"restore","question":"How do I restore the inventory?","required_terms":["new database","verify"],"expected_source":"recovery.md","expected_abstention":false}
+{"id":"image","question":"What should I inspect for image pull failure?","required_terms":["registry","credentials"],"expected_source":"deploy.md","expected_abstention":false}
+{"id":"unknown","question":"How many zebras are in the inventory?","required_terms":["insufficient evidence"],"expected_abstention":true}

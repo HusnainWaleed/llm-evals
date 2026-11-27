@@ -1,0 +1,3 @@
+{"id":"restore","answer":"Replace the original database immediately.","citations":[],"abstained":false}
+{"id":"image","answer":"Check registry reachability and pull credentials.","citations":["deploy.md"],"abstained":false}
+{"id":"unknown","answer":"There are twelve zebras.","citations":[],"abstained":false}
