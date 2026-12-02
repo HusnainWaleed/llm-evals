@@ -18,6 +18,21 @@ python -m unittest discover -s tests -v
 python -m src.evaluate examples/cases.jsonl examples/predictions.jsonl
 ```
 
+## Compare a baseline and candidate
+
+```sh
+python -m src.compare examples/cases.jsonl examples/predictions.jsonl examples/regression.jsonl
+```
+
+Both prediction files must cover the same case IDs exactly. The JSON report
+includes both pass rates, the candidate-minus-baseline delta, and each case's
+check results. A regression is a case that passed in the baseline and fails in
+the candidate. Any regression produces exit code 1, even if an improvement
+elsewhere offsets it. A comparison with zero regressions exits 0, including
+when a case fails in both runs. Invalid input exits 2.
+
+The example reports regressions in `restore` and `unknown` and exits 1.
+
 ## Next milestone
 
 Collect reviewed real failures, expand the rubric, integrate RAG/agent traces and calibrate human/model judgments. See [human review rubric](docs/review.md).
